@@ -1,6 +1,8 @@
+<!--
 <div align="center">
   <img src="images/logo.png" alt="Logo" width="180">
 </div>
+-->
 
 # [NeurIPS 2025] LabUtopia: High-Fidelity Simulation and Hierarchical Benchmark for Scientific Embodied Agents
 
@@ -13,9 +15,11 @@
 
 </div>
 
+<!--
 <div align="center">
   <img src="images/teaser.png" alt="LabUtopia Teaser" width="80%">
 </div>
+-->
 
 [中文版 README](README_CN.md) | [English README](README.md)
 
